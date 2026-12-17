@@ -4,7 +4,7 @@ I study **combinatorial optimization**. How can we find the best feasible soluti
 
 I’m a PhD student at **Nanjing University of Science and Technology**, conducting my doctoral research at the **Institute of Automation, Chinese Academy of Sciences (CASIA)**. I received my master’s degree from **Northeastern University, China**.
 
-🏆 **Outstanding Master’s Thesis Award** · Northeastern University, China
+🏆 **Outstanding Graduation Thesis Award** · Liaoning Province, China
 
 ## 💻 Open source
 
