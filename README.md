@@ -1,16 +1,18 @@
-# Xiju Wu
+# Hi, I’m Xiju Wu 👋
+
+I study **combinatorial optimization**. How can we find the best feasible solution when there are too many possibilities to check one by one?
 
 I’m a PhD student at **Nanjing University of Science and Technology**, conducting my doctoral research at the **Institute of Automation, Chinese Academy of Sciences (CASIA)**. I received my master’s degree from **Northeastern University, China**.
 
-I study how randomness and delayed responses shape the spread of infectious diseases. My work combines **stochastic modeling** and **sliding mode control** to understand when an epidemic persists and how its course can be changed.
+## 💻 Open source
 
-## Open source
-
-**[Daily Paper Reader](https://github.com/ziwenhahaha/daily-paper-reader)** · **1,000+ GitHub stars** · [Explore the live site](https://ziwenhahaha.github.io/daily-paper-reader/)
+**[Daily Paper Reader](https://github.com/ziwenhahaha/daily-paper-reader)** · ⭐ **1,000+ GitHub stars** · [Explore the live site](https://ziwenhahaha.github.io/daily-paper-reader/)
 
 I helped build Daily Paper Reader, an open-source tool that recommends papers from arXiv and OpenReview and lets readers ask questions about them. My contributions include [restoring support for OpenAI-compatible endpoints](https://github.com/ziwenhahaha/daily-paper-reader/pull/36), giving readers more choice in which models they use.
 
-## Selected publications
+## 📚 Selected publications
+
+My earlier work used stochastic models and sliding mode control to study how randomness and delayed responses affect the spread of infectious diseases.
 
 **[Stationary distribution and sliding mode control on a stochastic hybrid epidemic model with telegraph noise](https://doi.org/10.1016/j.nahs.2025.101580)**  
 **Xiju Wu**, Yue Zhang, Xinzhu Yan  
