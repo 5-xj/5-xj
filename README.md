@@ -1,16 +1,25 @@
-## Hi there 👋
+# Xiju Wu
 
-<!--
-**5-xj/5-xj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a PhD student at **Nanjing University of Science and Technology**, conducting my doctoral research at the **Institute of Automation, Chinese Academy of Sciences (CASIA)**. I received my master’s degree from **Northeastern University, China**.
 
-Here are some ideas to get you started:
+I study how randomness and delayed responses shape the spread of infectious diseases. My work combines **stochastic modeling** and **sliding mode control** to understand when an epidemic persists and how its course can be changed.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+
+**[Daily Paper Reader](https://github.com/ziwenhahaha/daily-paper-reader)** · **1,000+ GitHub stars** · [Explore the live site](https://ziwenhahaha.github.io/daily-paper-reader/)
+
+I helped build Daily Paper Reader, an open-source tool that recommends papers from arXiv and OpenReview and lets readers ask questions about them. My contributions include [restoring support for OpenAI-compatible endpoints](https://github.com/ziwenhahaha/daily-paper-reader/pull/36), giving readers more choice in which models they use.
+
+## Selected publications
+
+**[Stationary distribution and sliding mode control on a stochastic hybrid epidemic model with telegraph noise](https://doi.org/10.1016/j.nahs.2025.101580)**  
+**Xiju Wu**, Yue Zhang, Xinzhu Yan  
+*Nonlinear Analysis: Hybrid Systems*
+
+**[Dynamic behavior and sliding mode control on a stochastic epidemic model with alertness and distributed delay](https://doi.org/10.1016/j.cnsns.2023.107299)**  
+Yue Zhang, **Xiju Wu**  
+*Communications in Nonlinear Science and Numerical Simulation*
+
+**[Forecast analysis and sliding mode control on a stochastic epidemic model with alertness and vaccination](https://doi.org/10.1051/mmnp/2023003)**  
+Yue Zhang, **Xiju Wu**  
+*Mathematical Modelling of Natural Phenomena* · [Open-access PDF](https://www.mmnp-journal.org/articles/mmnp/pdf/2023/01/mmnp220092.pdf)
